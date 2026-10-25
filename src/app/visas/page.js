@@ -56,7 +56,7 @@ const Visas = () => {
   const [errors, setErrors] = useState({});
 
   const visaCollection = [
-    { id: 1, country: "United Kingdom", price: "Rs 245,000", time: "15-20 Days", type: "Tier 4 Student", img: "https://images.unsplash.com/photo-1513635269975-59663e0ca1ad?q=80&w=400" },
+    { id: 1, country: "United Kingdom", price: "Rs 245,000", time: "15-20 Days", type: "Tier 4 Student", img: "https://tse2.mm.bing.net/th/id/OIP.OmXTeorqxiLSTgO-MYLGTwHaEo?r=0&pid=Api&h=220&P=0" },
     { id: 2, country: "Canada", price: "Rs 310,000", time: "4-6 Weeks", type: "Express Entry", img: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=400" },
     { id: 3, country: "Germany", price: "Rs 195,000", time: "10-15 Days", type: "Job Seeker", img: "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=400" },
     { id: 4, country: "Australia", price: "Rs 285,000", time: "30 Days", type: "Skilled Migration", img: "https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?q=80&w=400" },
@@ -66,7 +66,7 @@ const Visas = () => {
     { id: 8, country: "Japan", price: "Rs 140,000", time: "8-12 Days", type: "Short Term Scholar", img: "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=400" },
     { id: 9, country: "Malaysia", price: "Rs 55,000", time: "3 Days", type: "eVisa Clearance", img: "https://images.unsplash.com/photo-1542856391-010fb87dcfed?q=80&w=400" },
     { id: 10, country: "Singapore", price: "Rs 95,000", time: "5-7 Days", type: "ICA Tourist", img: "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?q=80&w=400" },
-    { id: 11, country: "Saudi Arabia", price: "Rs 180,000", time: "2 Days", type: "Umrah Multi-Entry", img: "https://images.unsplash.com/photo-1586724237569-f38559db835c?q=80&w=400" },
+    { id: 11, country: "Saudi Arabia", price: "Rs 180,000", time: "2 Days", type: "Umrah Multi-Entry", img:"https://tse1.mm.bing.net/th/id/OIP.bcQKpkuK4tnz52pGV0HX6AHaEK?r=0&pid=Api&h=220&P=0" },
     { id: 12, country: "Switzerland", price: "Rs 220,000", time: "14 Days", type: "Premium Business Nomad", img: "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?q=80&w=400" },
     { id: 13, country: "France", price: "Rs 205,000", time: "12-15 Days", type: "Cultural Exchange", img: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=400" },
     { id: 14, country: "New Zealand", price: "Rs 290,000", time: "25 Days", type: "Work Conversion Track", img: "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=400" },
